@@ -158,7 +158,7 @@ export function normalizePlayerDocument(raw, expectedPlaylist) {
     };
   } else {
     const mmr = finiteNumber(raw?.mmr);
-    if (mmr === null || mmr < 0 || mmr > 35_000) reasons.push("invalid MMR");
+    if (mmr === null || mmr < 0 || mmr > 50_000) reasons.push("invalid MMR");
     const delta = finiteNumber(raw?.sessionMmrDelta);
     const startedAt = finiteNumber(raw?.sessionStartedAt);
     const lastSeen = finiteNumber(raw?.sessionLastSeen);
