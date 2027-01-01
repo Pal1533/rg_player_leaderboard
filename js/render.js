@@ -742,7 +742,7 @@ export function renderPlayerDialog(dialog, player, rank, options = {}) {
   heading.id = "playerDialogTitle";
   dialog.setAttribute("aria-labelledby", heading.id);
 
-  const isRanked = RANKED_PLAYLISTS_FOR_CARD.includes(player.playlist);
+  const isRanked = RANKED_PLAYLISTS_FOR_CARD.includes(player.playlist) || player.playlist === "wins";
   if (!isRanked) {
     renderLegacyPlayerDialog(dialog, panel, heading, player, rank);
     return;
